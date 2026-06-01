@@ -1,0 +1,425 @@
+html,
+body,
+#root {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+#root {
+    max-width: 100%;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+
+/* ================= NAVBAR ================= */
+
+nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+
+    height: 80px;
+    background: rgba(15, 23, 42, 0.75);
+    backdrop-filter: blur(10px);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 30px;
+    z-index: 1000;
+}
+
+/* Logo */
+
+.logo{
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Menu */
+
+.menu{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.menu a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+.menu a:hover{
+    color: #38bdf8;
+}
+
+/* ================= IMAGE SECTION ================= */
+
+.image-container{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.logo-image{
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    display: block;
+}
+/* Overlay */
+
+.image-container::before{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.45);
+    top: 0;
+    left: 0;
+}
+
+/* ================= CONTENT ================= */
+
+.content{
+    position: absolute;
+    top: 50%;
+    left: 70px;
+    transform: translateY(-50%);
+    width: 45%;
+    color: white;
+    z-index: 2;
+}
+.content h1{
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.content p{
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* ================= BUTTON ================= */
+
+.btn{
+    margin-top: 25px;
+    padding: 14px 28px;
+    border: none;
+    background-color: #38bdf8;
+    color: white;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    background-color: #0ea5e9;
+    transform: scale(1.05);
+}
+
+/* ================= SERVICES ================= */
+
+.services{
+    width: 100%;
+    padding: 80px 5%;
+    background-color: #f8fafc;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+.service-title{
+    text-align: center;
+    font-size: 45px;
+    color: #0f172a;
+    margin-bottom: 60px;
+    letter-spacing: 2px;
+}
+.service-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    width: 100%;
+}
+.service-box{
+    background-color: white;
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+    transition: 0.4s;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.service-box:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(56,189,248,0.3);
+}
+
+.icon{
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.service-box h2{
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #0f172a;
+}
+
+.service-box p{
+    font-size: 16px;
+    color: #475569;
+    line-height: 1.7;
+}
+
+/* ================= DOCTORS ================= */
+
+.doctors{
+    padding: 80px 8%;
+    background: white;
+}
+
+.doctor-title{
+    text-align: center;
+    font-size: 45px;
+    margin-bottom: 60px;
+    color: #0f172a;
+}
+
+.doctor-container{
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.doctor-card{
+    width: 320px;
+    background: #f8fafc;
+    border-radius: 20px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 30px;
+    transition: 0.4s;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.doctor-card:hover{
+    transform: translateY(-10px);
+}
+
+.doctor-card img{
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+.doctor-card h2{
+    margin-top: 20px;
+    color: #0f172a;
+}
+
+.doctor-card h3{
+    margin: 10px 0;
+    color: #38bdf8;
+}
+
+.doctor-card p{
+    padding: 0 20px;
+    line-height: 1.6;
+}
+
+.doctor-card button{
+    margin-top: 20px;
+    padding: 12px 24px;
+    border: none;
+    background: #38bdf8;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.doctor-card button:hover{
+    background: #0ea5e9;
+}
+
+/* ================= WHY US ================= */
+
+.why-us{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 80px 8%;
+    gap: 50px;
+    background: #f1f5f9;
+}
+
+.why-image img{
+    width: 500px;
+    border-radius: 20px;
+}
+
+.why-content{
+    flex: 1;
+}
+
+.why-content h1{
+    font-size: 45px;
+    margin-bottom: 20px;
+    color: #0f172a;
+}
+
+.why-content p{
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.points div{
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+/* ================= STATS ================= */
+
+.stats{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 80px 8%;
+    background: #0f172a;
+    color: rgb(246, 242, 242);
+}
+
+.stat-box{
+    text-align: center;
+}
+
+.stat-box h1{
+    font-size: 60px;
+    color: #38bdf8;
+}
+
+.stat-box p{
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+/* ================= REVIEWS ================= */
+
+.reviews{
+    padding: 80px 8%;
+    background: white;
+}
+
+.review-title{
+    text-align: center;
+    color:#0f172a;
+    font-size: 45px;
+    margin-bottom: 60px;
+}
+
+.review-container{
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.review-card{
+    width: 320px;
+    background: #f8fafc;
+    color:#0f172a;
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.review-card p{
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* ================= APPOINTMENT ================= */
+
+.appointment{
+    padding: 80px 8%;
+    background: #e0f2fe;
+    text-align: center;
+}
+
+.appointment h1{
+    font-size: 45px;
+    color:#0f172a;
+    margin-bottom: 40px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 500px;
+    margin: auto;
+}
+
+form input,
+form select{
+    padding: 16px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+form button{
+    padding: 16px;
+    border: none;
+    background: #0f172a;
+    color: white;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+footer h1{
+    margin-bottom: 20px;
+}
+
+footer p{
+    margin-bottom: 10px;
+}
+
+.copy{
+    margin-top: 20px;
+    color: #94a3b8;
+}
+html,
+body{
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+#root{
+    width: 100%;
+    max-width: 100%;
+}
